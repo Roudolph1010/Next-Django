@@ -1,10 +1,4 @@
 <div align="center" id="top">
-  <p>
-    <a href="https://github.com/brlaney/django-next/commits/master">
-      <img src="https://img.shields.io/github/last-commit/brlaney/django-next?style=flat-square">
-    </a>
-    <a href="#status"><img src="https://img.shields.io/badge/Maintained-yes-green.svg?style=flat-square"></a>
-  </p>
   <h1>Django-Next</h1>
   <h5>A basic, full-stack web application</h5>
   <p><b>Django-Next</b> contains a backend <b>Django app</b> that features restful api endpoints. </br> It also contains a <b>Next.js</b> app for the frontend which fetches data from the api.</p>
@@ -37,7 +31,7 @@
 ## 1. Clone repository
 
 ```C
-git clone https://github.com/awesomedev08/Django-NextJS.git
+git clone https://github.com/YOUR_USERNAME/YOUR_REPOSITORY.git
 ```
 
 ## 2. Setup the backend **Dj-api**

@@ -29,7 +29,7 @@ export default function Contact() {
           </motion.div>
 
           <form
-            action='https://getform.io/f/6772130c-7f9c-4e5b-8642-9bbd15059f1c'
+            action=''
             method='POST'
             className={styles.form}
             noValidate
